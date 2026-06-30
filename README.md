@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://github.com/dityagupta20/assets-/blob/main/ChatGPT%20Image%20Jun%2030,%202026,%2008_05_53%20PM.png?raw=true" width="100%" alt="Ditya Gupta Banner">
+</p>
+
+<br>
+
 <div align="center">
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hello, I'm Ditya Gupta
